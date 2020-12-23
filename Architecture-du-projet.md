@@ -2,6 +2,7 @@ Ce projet contient le code source et les fichiers de soutien pour l'application 
 
 Ce projet comprend les fichiers et dossiers suivants :
 
+- airtbale - Le code des Airtable Scripts
 - src - Code pour la fonction Lambda de l'application.
 - events - Événements d'invocation que vous pouvez utiliser pour invoquer la fonction.
 - tests - Tests unitaires pour le code de l'application.
