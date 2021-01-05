@@ -6,6 +6,3 @@
   - [Déploiement automatisé](https://github.com/ShareITio/konexio-backend/wiki/Déploiement-automatisé)
 - Airtable
   - [Airtable Scripts](https://github.com/ShareITio/konexio-backend/wiki/Airtable-Scripts)
-
-
-
