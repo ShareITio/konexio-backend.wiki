@@ -1,4 +1,4 @@
-Le déploiement automatisé de l'infrastructure AWS s'effectue grace à l'outil [AWS CodePipeline](https://aws.amazon.com/fr/codepipeline/).
+Le déploiement automatisé (CI/CD) de l'infrastructure AWS s'effectue grace à l'outil [AWS CodePipeline](https://aws.amazon.com/fr/codepipeline/).
 
 ![Schéma des étapes du pipeline](./pipeline.png)
 
