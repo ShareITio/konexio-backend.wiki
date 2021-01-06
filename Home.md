@@ -6,4 +6,4 @@ Sur ce dépos git est disponible, les **AWS LAMBDA** et **Airtable Sripts** de K
 Tous les Airtable Sripts de Konexio sont accessible depuis `./airtable`.
 
 Voici le diagramme d'architecture et d'interaction des outils utilisés.
-![Diagrame d'intéraction](./diagram.svg)
+![Diagrame d'intéraction](./diagram.png)
