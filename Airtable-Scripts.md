@@ -1,5 +1,9 @@
 Ici sont stockés les Airtable script du projet pour sécuriser grâce à des tests unitaires, éviter toute perte de code et améliorer sa qualité.
 
+On utilise ici [WebPack](https://webpack.js.org/configuration/) pour compiler nos scripts et modules en un seul fichier.
+
+_TODO: definir webpack et son fonctionnement_
+
 ## Une compilation expérimentale
 
 Il est possible de découper son scripte en plusieurs fichiers, puis de le compiler/optimiser en passant par **WebPack**.
